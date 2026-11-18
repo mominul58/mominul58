@@ -28,7 +28,7 @@
 
 I'm **Md. Mominul Islam**, a Geography and Environment researcher and GIS Analyst based in Bangladesh. I combine **Earth observation, hydrological and hydraulic modelling, and explainable machine learning** to understand environmental change and assess water, climate, and multi-hazard risks.
 
-I am pursuing an **MS in Geography and Environment at Shahjalal University of Science and Technology (SUST)** and working as a **GIS Analyst (Water Modelling) at SPEKTER GmbH, Germany**.
+I am pursuing an **MS in Geography and Environment at Shahjalal University of Science and Technology (SUST)**.
 
 My work connects spatial research with practical tools—from flood susceptibility mapping to QGIS plugin development.
 
