@@ -1,132 +1,152 @@
 <p align="center">
-  <img src="assets/profile-banner.svg" alt="Md. Mominul Islam — geospatial research, water and climate risk" width="100%">
-</p>
-
-<h1 align="center">Turning spatial data into environmental insight.</h1>
-
-<p align="center">
-  <b>Geospatial Researcher · GIS Analyst · QGIS Plugin Developer</b><br>
-  GIS &amp; Remote Sensing · Water Modelling · GeoAI · Climate &amp; Disaster Risk
+  <a href="https://www.mominul58.me/"><img src="assets/profile-banner.svg" alt="Md. Mominul Islam: geospatial science for water and climate risk. Seeking a PhD position." width="100%"></a>
 </p>
 
 <p align="center">
-  <a href="https://mominul58.github.io/"><img src="https://img.shields.io/badge/Portfolio-0F766E?style=for-the-badge&amp;logo=githubpages&amp;logoColor=white" alt="Portfolio website"></a>
-  <a href="https://scholar.google.com/citations?user=A0AwIwEAAAAJ&amp;hl=en"><img src="https://img.shields.io/badge/Google_Scholar-164E63?style=for-the-badge&amp;logo=googlescholar&amp;logoColor=white" alt="Publications on Google Scholar"></a>
-  <a href="https://www.linkedin.com/in/mominul58/"><img src="https://img.shields.io/badge/LinkedIn-1E3A5F?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn profile"></a>
-  <a href="mailto:mominul.sust2020@gmail.com"><img src="https://img.shields.io/badge/Email-334155?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email Mominul"></a>
+  <a href="https://www.mominul58.me/"><img src="https://img.shields.io/badge/Website-0F766E?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Website"></a>
+  <a href="https://scholar.google.com/citations?user=A0AwIwEAAAAJ&amp;hl=en"><img src="https://img.shields.io/badge/Google_Scholar-164E63?style=for-the-badge&amp;logo=googlescholar&amp;logoColor=white" alt="Google Scholar"></a>
+  <a href="https://orcid.org/0009-0004-1219-5252"><img src="https://img.shields.io/badge/ORCID-4D7C0F?style=for-the-badge&amp;logo=orcid&amp;logoColor=white" alt="ORCID"></a>
+  <a href="https://www.linkedin.com/in/mominul58/"><img src="https://img.shields.io/badge/LinkedIn-1E3A5F?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="mailto:mominul.sust2020@gmail.com"><img src="https://img.shields.io/badge/Email-334155?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email"></a>
 </p>
+
+I'm a geospatial researcher based in Sylhet, Bangladesh. I hold an **MS in Geography and Environment** from Shahjalal University of Science and Technology (SUST) and work part-time as a **GIS Analyst (Water Resources) at SPEKTER GmbH**, Germany. I combine Earth observation, hydrological and hydraulic modelling, and explainable machine learning to study floods, hydroclimatic extremes and multi-hazard risk.
+
+> **I am looking for a PhD position** in compound climate risk, flood modelling or watershed digital twins. [Email me](mailto:mominul.sust2020@gmail.com) if our interests overlap.
 
 <p align="center">
-  <a href="#about">About</a> &nbsp;·&nbsp;
-  <a href="#featured-work">Featured work</a> &nbsp;·&nbsp;
-  <a href="#research">Research</a> &nbsp;·&nbsp;
-  <a href="#publications">Publications</a> &nbsp;·&nbsp;
-  <a href="#toolkit">Toolkit</a>
+  <picture><source media="(max-width: 600px)" srcset="assets/focus-phone.svg"><img src="assets/focus.svg" alt="Research focus: flood risk, water modelling, Earth observation, explainable AI" width="100%"></picture>
 </p>
 
-## About
+## News
 
-I'm **Md. Mominul Islam**, a Geography and Environment researcher and GIS Analyst based in Bangladesh. I combine **Earth observation, hydrological and hydraulic modelling, and explainable machine learning** to understand environmental change and assess water, climate, and multi-hazard risks.
+- **Dec 2026:** Our urban heat study of Sylhet was published in [*Sustainable Cities and Society*](https://doi.org/10.1016/j.scs.2026.108199).
+- **Dec 2026:** Presented posters at the 2nd International Conference of Physical Sciences (ICPS-2026), SUST.
+- **Nov 2026:** Defended my Master's thesis on compound hydroclimatic risk in the Teesta River Basin.
 
-I am pursuing an **MS in Geography and Environment at Shahjalal University of Science and Technology (SUST)**.
+## Education
 
-My work connects spatial research with practical tools—from flood susceptibility mapping to QGIS plugin development.
+| Period | Degree | Result |
+| :--- | :--- | :--- |
+| Aug 2025 – Nov 2026 | **MS in Geography and Environment**, SUST<br>Thesis: [Seasonal Water Paradox and Compound Hydroclimatic Risk Regimes in Bangladesh’s Teesta River Basin](https://drive.google.com/file/d/1w-O7oJ8jgObUzvtMe8VhtuLcTHvOO_4q/view?usp=sharing) | CGPA&nbsp;3.65&nbsp;/&nbsp;4.00 |
+| Feb 2020 – Jul 2025 | **BSc in Geography and Environment**, SUST<br>Project: [What Shapes Earthquake Risk in Bangladesh?](https://drive.google.com/file/d/19F2S4iPMYGQ3waHf5sSjGPxxNi88a2rc/view?usp=sharing) | CGPA&nbsp;3.62&nbsp;/&nbsp;4.00 |
+
+## Experience
+
+| Period | Role |
+| :--- | :--- |
+| Sep 2025 – Present | **GIS Analyst (part-time freelancer)**, SPEKTER GmbH, Herzogenaurach, Germany<br>Hydrological and hydraulic modelling and GIS analysis with SMS and the MIKE suite for water-infrastructure and flood-risk projects. |
+| Sep 2022 – Jul 2025 | **Research Assistant**, Department of Geography and Environment, SUST<br>GIS, remote sensing and explainable machine learning for flood, earthquake and climate-risk research. |
+
+<p align="center"><img src="assets/network.svg" alt="" width="100%"></p>
 
 ## Featured work
 
 <table>
   <tr>
-    <td colspan="2">
-      <h3>🌊 <a href="https://github.com/mominul58/FloodML-Geo">FloodML-Geo</a></h3>
+    <td width="34%" align="center">
+      <a href="https://github.com/mominul58/FloodML-Geo"><img src="assets/floodml-map.png" alt="Flood susceptibility map made with FloodML-Geo" width="240"></a>
+    </td>
+    <td width="66%" valign="top">
+      <h3><a href="https://github.com/mominul58/FloodML-Geo">FloodML-Geo</a></h3>
       <p><b>Flood susceptibility mapping inside QGIS.</b></p>
-      <p>A QGIS Processing Toolbox workflow for preparing training data, checking predictors, training machine-learning models, validating with spatial cross-validation, and mapping susceptibility. Includes explainability, uncertainty outputs, and independent-test tools.</p>
-      <p><code>QGIS</code> <code>Python</code> <code>Spatial cross-validation</code> <code>Explainable ML</code></p>
-      <p><a href="https://github.com/mominul58/FloodML-Geo">Explore the project →</a> &nbsp;·&nbsp; <a href="https://mominul58.github.io/FloodML-Geo/">Results gallery →</a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🛰️ Hydroclimatic whiplash</h3>
-      <p>Investigating dry-to-wet transitions, inundation, and cropland stress in the Sunamganj haor using satellite and reanalysis data.</p>
-      <p><code>Earth observation</code> <code>Hydroclimate</code></p>
-      <a href="https://github.com/mominul58/Hydroclimatic-Whiplash-and-Cropland-Stress-in-the-Sunamganj-Haor">Explore the research →</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🗺️ Bangladesh Census GIS</h3>
-      <p>Bangladesh 2022 census GIS data shared in GeoPackage format for use in QGIS and other geospatial workflows.</p>
-      <p><code>GIS data</code> <code>GeoPackage</code></p>
-      <a href="https://github.com/mominul58/Bangladesh-2022-Census-GIS">Explore the dataset →</a>
+      <p>The flood raster goes in; spatially validated models, SHAP explanations and susceptibility maps come out. It includes a self-test and a check for test data that overlaps the training data.</p>
+      <p><code>QGIS</code> <code>Random Forest</code> <code>XGBoost</code> <code>LightGBM</code> <code>SHAP</code></p>
+      <p><a href="https://github.com/mominul58/FloodML-Geo">Code</a> &nbsp;·&nbsp; <a href="https://www.mominul58.me/FloodML-Geo/">Results and user guide</a></p>
     </td>
   </tr>
 </table>
 
-## Research
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/mominul58/m21fm-culvert-toolbox">M21FM Culverts</a></h3>
+      <p>ArcGIS tools to add, audit and repair culvert connections in MIKE 21 FM models.</p>
+      <p><code>ArcGIS</code> <code>MIKE 21 FM</code> <code>Python</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://colophoncheck.netlify.app/">Colophon</a></h3>
+      <p>A browser tool that checks a manuscript's in-text citations against its reference list.</p>
+      <p><code>Web app</code> <code>Crossref</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/mominul58/Hydroclimatic-Whiplash-and-Cropland-Stress-in-the-Sunamganj-Haor">Hydroclimatic whiplash</a></h3>
+      <p>Dry-to-wet transitions, inundation and cropland stress in the Sunamganj haor, from satellite and reanalysis data.</p>
+      <p><code>MODIS</code> <code>Sentinel-1</code> <code>ERA5-Land</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/mominul58/Bangladesh-2022-Census-GIS">Bangladesh Census GIS</a></h3>
+      <p>Bangladesh 2022 census GIS data in GeoPackage format, ready for QGIS.</p>
+      <p><code>GeoPackage</code> <code>Open data</code></p>
+    </td>
+  </tr>
+</table>
 
-| Water, climate & ecosystems | GeoAI, hazards & society |
-| :--- | :--- |
-| Hydrological and flood modelling | Machine learning for geospatial analysis |
-| Compound hydroclimatic risk | Explainable AI and spatial statistics |
-| Earth observation and environmental monitoring | Disaster and multi-hazard risk assessment |
-| Wetland and vegetation dynamics | Climate vulnerability and migration |
+<p align="center"><img src="assets/network.svg" alt="" width="100%"></p>
 
-<details>
-<summary><b>Explore my current research themes</b></summary>
+## Selected publications
 
-- **Teesta River Basin:** compound hydroclimatic risk and seasonal water variability.
-- **Heat and urban change:** extreme afternoon heat, urban expansion, and environmental vulnerability in Bangladesh.
-- **Coastal livelihoods:** climate stress, vulnerability, and migration.
-- **Wetland ecosystems:** hydro-environmental controls on vegetation condition.
-- **Flood and seismic hazards:** geospatial and machine-learning approaches to risk assessment.
+- [**A multi-model geospatial framework for assessing urban vegetation, surface heat dynamics, and cooling priorities in Sylhet City Corporation, Bangladesh**](https://doi.org/10.1016/j.scs.2026.108199)<br>*Sustainable Cities and Society* 154, 108199 (2027) · Q1
+- [**What Shapes Earthquake Risk in Bangladesh? Geospatial Insights from Physical and Social Factors Using a Spatial Meta-Regression Approach**](https://doi.org/10.1007/s41748-026-01089-4)<br>*Earth Systems and Environment* 10, 9111–9161 (2026) · Q1
+- [**Flash flood susceptibility mapping in the northeastern haor basin of Bangladesh using tree-based ensemble models**](https://doi.org/10.1007/s41324-026-00715-7)<br>*Spatial Information Research* 34, 66 (2026)
+- [**Integrating coastal dynamics, ecosystem service value, and ecotourism suitability for conservation-oriented planning on Sonadia Island, Bangladesh**](https://doi.org/10.1007/s11852-026-01315-1)<br>*Journal of Coastal Conservation* 30, 130 (2026)
+- [**Why monthly earthquake forecasting fails in low-seismicity regions? Insights from zero-inflated seismic records and b-value analysis in Bangladesh**](https://doi.org/10.1007/s12040-026-02965-3)<br>*Journal of Earth System Science* (2026)
 
-</details>
+See [all publications on my website](https://www.mominul58.me/publications.html) or [Google Scholar](https://scholar.google.com/citations?user=A0AwIwEAAAAJ&hl=en).
 
-## Publications
+<p align="center"><img src="assets/network.svg" alt="" width="100%"></p>
 
-Selected journal articles. Follow the titles for the published papers.
+## Current research
 
-| Article | Journal |
-| :--- | :--- |
-| [**What Shapes Earthquake Risk in Bangladesh?**](https://doi.org/10.1007/s41748-026-01089-4) | *Earth Systems and Environment* · 2026 |
-| [**Understanding Morphological and Hydrological Changes in the Dhaleshwari River Basin**](https://doi.org/10.1080/15715124.2025.2610998) | *International Journal of River Basin Management* · 2026 |
-| [**Optimizing Artificial Rainwater Harvesting in Northwest Bangladesh**](https://doi.org/10.1007/s41101-025-00381-0) | *Water Conservation Science and Engineering* · 2025 |
-| [**Geospatial Assessment of Climate-Driven Migration in Coastal Bangladesh**](https://doi.org/10.1007/s44288-025-00227-1) | *Discover Geoscience* · 2025 |
-
-[View all publications on Google Scholar →](https://scholar.google.com/citations?user=A0AwIwEAAAAJ&hl=en)
+- **Extreme rainfall:** regional frequency analysis and return levels in the Surma–Kushiyara Basin.
+- **Rainfall persistence:** explainable prediction of when extreme rainfall ends in the northeastern haor region.
+- **Multi-hazard risk:** a review of global patterns, drivers and impacts in a changing climate (2015–2025).
 
 ## Toolkit
+
+**GIS and remote sensing**
+
+<p>
+  <img src="https://img.shields.io/badge/ArcGIS_Pro-2C7AC3?style=flat-square" alt="ArcGIS Pro">
+  <img src="https://img.shields.io/badge/QGIS-589632?style=flat-square&amp;logo=qgis&amp;logoColor=white" alt="QGIS">
+  <img src="https://img.shields.io/badge/Google_Earth_Engine-4285F4?style=flat-square&amp;logo=googleearthengine&amp;logoColor=white" alt="Google Earth Engine">
+</p>
+
+**Hydrological and hydraulic modelling**
+
+<p>
+  <img src="https://img.shields.io/badge/MIKE_FLOOD-0F766E?style=flat-square" alt="MIKE FLOOD">
+  <img src="https://img.shields.io/badge/MIKE_11-0F766E?style=flat-square" alt="MIKE 11">
+  <img src="https://img.shields.io/badge/MIKE_21-0F766E?style=flat-square" alt="MIKE 21">
+  <img src="https://img.shields.io/badge/MIKE%2B-0F766E?style=flat-square" alt="MIKE+">
+  <img src="https://img.shields.io/badge/HEC--RAS-0F766E?style=flat-square" alt="HEC-RAS">
+  <img src="https://img.shields.io/badge/SWAT%2B-0F766E?style=flat-square" alt="SWAT+">
+  <img src="https://img.shields.io/badge/Delft3D-0F766E?style=flat-square" alt="Delft3D">
+  <img src="https://img.shields.io/badge/HydroAS-0F766E?style=flat-square" alt="HydroAS">
+</p>
+
+**Programming and analysis**
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python">
   <img src="https://img.shields.io/badge/R-276DC3?style=flat-square&amp;logo=r&amp;logoColor=white" alt="R">
-  <img src="https://img.shields.io/badge/QGIS-589632?style=flat-square&amp;logo=qgis&amp;logoColor=white" alt="QGIS">
-  <img src="https://img.shields.io/badge/ArcGIS_Pro-2C7AC3?style=flat-square" alt="ArcGIS Pro">
-  <img src="https://img.shields.io/badge/Earth_Engine-4285F4?style=flat-square&amp;logo=googleearth&amp;logoColor=white" alt="Google Earth Engine">
-  <img src="https://img.shields.io/badge/MIKE_Suite-164E63?style=flat-square" alt="MIKE Suite">
-  <img src="https://img.shields.io/badge/HEC--RAS-0F766E?style=flat-square" alt="HEC-RAS">
+  <img src="https://img.shields.io/badge/JavaScript_(Earth_Engine)-A16207?style=flat-square&amp;logo=javascript&amp;logoColor=white" alt="JavaScript (Earth Engine)">
+  <img src="https://img.shields.io/badge/Explainable_AI_(SHAP)-7C3AED?style=flat-square" alt="Explainable AI (SHAP)">
 </p>
 
-| Area | Tools & methods |
-| :--- | :--- |
-| **GIS & Earth observation** | ArcGIS Pro, QGIS, Google Earth Engine, remote sensing, spatial analysis |
-| **Hydrological & hydraulic modelling** | MIKE Suite, MIKE FLOOD, MIKE 11, MIKE 21, MIKE SHE, HEC-RAS |
-| **Programming & analysis** | Python, R, GeoPandas, statistical and spatial analysis |
-| **Machine learning** | Geospatial prediction, model interpretation, explainable AI |
+## Leadership and awards
 
-<details>
-<summary><b>How I approach a research problem</b></summary>
+- **General Secretary**, YouthMappers at SUST (Apr 2024 – present)
+- **SUST Higher Education Fellowship/Scholarship**, 2026
+- **University Merit Scholarship**, SUST, Fall 2019 – Spring 2020
 
-1. **Observe:** bring together Earth observation and spatial datasets.
-2. **Prepare:** process GIS inputs and investigate statistical and spatial patterns.
-3. **Model:** apply hydrological, hazard, and machine-learning methods suited to the question.
-4. **Interpret:** use explainable AI to understand model behaviour and translate results into risk maps and decision support.
-
-</details>
-
----
+<p align="center"><img src="assets/network.svg" alt="" width="100%"></p>
 
 <p align="center">
-  <b>Let's connect around geospatial research, water modelling, and environmental risk.</b><br>
+  Open to collaboration on GIS, hydrological modelling and climate risk research.<br>
   <a href="mailto:mominul.sust2020@gmail.com">Email</a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/mominul58/">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="https://mominul58.github.io/">Portfolio</a>
+  <a href="https://www.mominul58.me/">www.mominul58.me</a>
 </p>
