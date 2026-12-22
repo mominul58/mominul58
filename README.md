@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://www.mominul58.me/"><img src="assets/profile-banner.svg" alt="Md. Mominul Islam: geospatial science for water and climate risk. Seeking a PhD position." width="100%"></a>
+  <a href="https://www.mominul58.me/"><img src="assets/profile-banner.svg" alt="Md. Mominul Islam: geospatial science for water and climate risk." width="100%"></a>
 </p>
 
 <p align="center">
@@ -10,9 +10,17 @@
   <a href="mailto:mominul.sust2020@gmail.com"><img src="https://img.shields.io/badge/Email-334155?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email"></a>
 </p>
 
-I'm a geospatial researcher based in Sylhet, Bangladesh. I hold an **MS in Geography and Environment** from Shahjalal University of Science and Technology (SUST) and work part-time as a **GIS Analyst (Water Resources) at SPEKTER GmbH**, Germany. I combine Earth observation, hydrological and hydraulic modelling, and explainable machine learning to study floods, hydroclimatic extremes and multi-hazard risk.
+## About me
 
-> **I am looking for a PhD position** in compound climate risk, flood modelling or watershed digital twins. [Email me](mailto:mominul.sust2020@gmail.com) if our interests overlap.
+I'm **Md. Mominul Islam**, a geospatial researcher based in Sylhet, Bangladesh. I study how water, climate and people interact, and how spatial data can help communities prepare for floods, heat, drought and earthquakes.
+
+I completed my **BSc and MS in Geography and Environment** at Shahjalal University of Science and Technology (SUST). My Master's thesis combined multi-source remote sensing and machine learning to assess compound hydroclimatic risk in Bangladesh's Teesta River Basin. For my undergraduate project, I examined the physical and social factors that shape earthquake risk across the country, and that work was later published in *Earth Systems and Environment*.
+
+I work part-time as a **GIS Analyst (Water Resources) at SPEKTER GmbH** in Germany, where I support hydrological and hydraulic modelling for water-infrastructure and flood-risk projects. Before that, I spent almost three years as a Research Assistant at SUST, working on flood, earthquake and climate-risk studies.
+
+My research brings together Earth observation, hydrological modelling and explainable machine learning. I also like turning methods into tools that others can use, such as **FloodML-Geo**, my open-source QGIS plugin for flood susceptibility mapping. My goal is to translate research into practical solutions for resilient communities, sustainable water systems and climate-informed decisions.
+
+Outside research, I serve as General Secretary of YouthMappers at SUST. I speak English and Bengali.
 
 <p align="center">
   <picture><source media="(max-width: 600px)" srcset="assets/focus-phone.svg"><img src="assets/focus.svg" alt="Research focus: flood risk, water modelling, Earth observation, explainable AI" width="100%"></picture>
