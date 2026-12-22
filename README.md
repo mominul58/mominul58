@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://www.mominul58.me/"><img src="assets/profile-banner.svg" alt="Md. Mominul Islam: geospatial science for water and climate risk." width="100%"></a>
+  <a href="https://www.mominul58.me/"><img src="assets/banner.svg" alt="Md. Mominul Islam: geospatial science for water and climate risk." width="100%"></a>
 </p>
 
 <p align="center">
